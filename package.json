@@ -1,0 +1,51 @@
+{
+  "name": "centaur",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Centaur Telegram trading bot",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write .",
+    "test": "vitest run --reporter=verbose",
+    "test:watch": "vitest",
+    "delete:suborg": "tsx scripts/delete-suborg.ts",
+    "scripts:list-symbols": "tsx scripts/list-symbols.ts",
+    "scripts:get-tokens-by-symbol": "tsx scripts/get-tokens-by-symbol.ts",
+    "scripts:get-tokens-by-address": "tsx scripts/get-tokens-by-address.ts",
+    "scripts:list-pools": "tsx scripts/list-pools.ts",
+    "scripts:get-metadata": "tsx scripts/get-metadata.ts",
+    "scripts:apt-usdc-best-pool": "tsx scripts/apt-usdc-best-pool.ts",
+    "scripts:get-priority": "tsx scripts/getPriorityForSymbol.ts"
+  },
+  "engines": {
+    "node": ">=18.19.0"
+  },
+  "dependencies": {
+    "@aptos-labs/script-composer-sdk": "^0.2.0",
+    "@aptos-labs/ts-sdk": "^4.0.0",
+    "@hyperionxyz/sdk": "^0.0.19",
+    "@turnkey/sdk-server": "^4.8.0",
+    "dotenv": "^16.4.5",
+    "elliptic": "^6.6.1",
+    "firebase-admin": "^13.5.0",
+    "grammy": "^1.24.1",
+    "ioredis": "^5.4.1",
+    "pino": "^9.3.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.12",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.3.3",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4",
+    "vitest": "^1.6.0"
+  }
+}
